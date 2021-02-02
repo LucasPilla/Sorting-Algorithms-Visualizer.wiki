@@ -1,4 +1,9 @@
 # Sorting Algorithms Visualizer
+This page was made thanks to [@asinghgaba](https://github.com/asinghgaba) and [@viveksoundrapandy](https://github.com/viveksoundrapandy)
+
+
+❗ Currently there is no way no open pull requests to the wiki, so if you want to contribute the oficial wiki repository is [Sorting-Algorithms-Visualizer-Wiki](https://github.com/asinghgaba/Sorting-Algorithms-Visualizer-Wiki). Open an issue here 
+reporting your changes❗
 
 ## Algorithms
 
@@ -10,9 +15,8 @@ Time complexity:
 |:-:|:-:|:-:|
 |O(n)|O(n2)|O(n2)|
 
-![bubble sort animated](http://www.xybernetics.com/techtalk/SortingAlgorithmsExplained/images/bubble1.gif) 
+![bubble sort animated](https://github.com/asinghgaba/Sorting-Algorithms-Visualizer-Wiki/blob/master/gifs/bubble_sort.gif?raw=true) 
 
-Source: http://www.xybernetics.com/techtalk/SortingAlgorithmsExplained/SortingAlgorithmsExplained.html
 <br/><br/>
 
 ### Selection Sort
@@ -23,9 +27,8 @@ Time complexity:
 |:-:|:-:|:-:|
 |O(n2)|O(n2)|O(n2)|
 
-![selection sort animated](http://www.xybernetics.com/techtalk/SortingAlgorithmsExplained/images/SelectionEg01.gif)
+![selection sort animated](https://github.com/asinghgaba/Sorting-Algorithms-Visualizer-Wiki/blob/master/gifs/selection_sort.gif?raw=true)
 
-Source: http://www.xybernetics.com/techtalk/SortingAlgorithmsExplained/SortingAlgorithmsExplained.html
 <br/><br/>
 
 ### Insertion Sort
@@ -36,9 +39,8 @@ Time complexity:
 |:-:|:-:|:-:|
 |O(n)|O(n2)|O(n2)|
 
-![insertion sort animated](https://i.pinimg.com/originals/92/b0/34/92b034385c440e08bc8551c97df0a2e3.gif)
+![insertion sort animated](https://github.com/asinghgaba/Sorting-Algorithms-Visualizer-Wiki/blob/master/gifs/insertion_sort.gif?raw=true)
 
-Source: http://www.xybernetics.com/techtalk/SortingAlgorithmsExplained/SortingAlgorithmsExplained.html
 <br/><br/>
 
 ### Cocktail Sort
@@ -49,11 +51,9 @@ Time complexity:
 |:-:|:-:|:-:|
 |O(1)|O(n2)|O(n2)|
 
-![cocktail sort animated](https://i.makeagif.com/media/11-26-2015/9SMe_Z.gif)
+![cocktail sort animated](https://github.com/asinghgaba/Sorting-Algorithms-Visualizer-Wiki/blob/master/gifs/cocktail_sort.gif?raw=true)
 
-Source: https://www.youtube.com/watch?v=Xmx_6YRBaq8
 <br/><br/>
-
 
 ### Merge Sort
 Merge sort is a sorting technique based on divide and conquer technique. It is one of the most respected algorithms. Merge sort first divides the array into equal halves and then combines them in a sorted manner.
@@ -63,9 +63,8 @@ Time complexity:
 |:-:|:-:|:-:|
 |O(nlogn)|O(nlogn)|O(nlogn)|
 
-![merge sort animated](http://www.xybernetics.com/techtalk/SortingAlgorithmsExplained/images/merge.gif)
+![merge sort animated](https://github.com/asinghgaba/Sorting-Algorithms-Visualizer-Wiki/blob/master/gifs/merge_sort.gif?raw=true)
 
-Source: http://www.xybernetics.com/techtalk/SortingAlgorithmsExplained/SortingAlgorithmsExplained.html
 <br/><br/>
 
 
@@ -77,9 +76,8 @@ Time complexity:
 |:-:|:-:|:-:|
 |O(nlogn)|O(nlogn)|O(n2)|
 
-![quick sort animated](http://www.xybernetics.com/techtalk/SortingAlgorithmsExplained/images/quick1.gif)
+![quick sort animated](https://github.com/asinghgaba/Sorting-Algorithms-Visualizer-Wiki/blob/master/gifs/quick_sort.gif?raw=true)
 
-Source: http://www.xybernetics.com/techtalk/SortingAlgorithmsExplained/SortingAlgorithmsExplained.html
 <br/><br/>
 
 
@@ -91,17 +89,8 @@ Time complexity:
 |:-:|:-:|:-:|
 |O(n+k)|O(n+k)|O(n+k)|
 
-**Filling the count array:**
+![count sort animated](https://github.com/asinghgaba/Sorting-Algorithms-Visualizer-Wiki/blob/master/gifs/counting_sort.gif?raw=true)
 
-![count sort animated 1](https://3.bp.blogspot.com/-jJchly1BkTc/WLGqCFDdvCI/AAAAAAAAAHA/luljAlz2ptMndIZNH0KLTTuQMNsfzDeFQCLcB/s1600/CSortUpdatedStepI.gif)
-
-Source: https://nguyenvanhieu.vn/counting-sort/
-
-**Actual sorting:**
-
-![count sort animated 2](https://1.bp.blogspot.com/-xPqylngqASY/WLGq3p9n9vI/AAAAAAAAAHM/JHdtXAkJY8wYzDMBXxqarjmhpPhM0u8MACLcB/s1600/ResultArrayCS.gif)
-
-Source: https://nguyenvanhieu.vn/counting-sort/
 <br/><br/>
 
 ### Heap Sort
@@ -114,9 +103,8 @@ Time complexity:
 
 A Binary Heap is a Complete Binary Tree where items are stored in a special order such that value in a parent node is greater(or smaller) than the values in its two children nodes. The former is called as max heap and the latter is called min-heap. The heap can be represented by a binary tree or array.
 
-![heap sort animated](http://www.xybernetics.com/techtalk/SortingAlgorithmsExplained/images/heap1.gif)
+![heap sort animated](https://github.com/asinghgaba/Sorting-Algorithms-Visualizer-Wiki/blob/master/gifs/heap_sort.gif?raw=true)
 
-Source: http://www.xybernetics.com/techtalk/SortingAlgorithmsExplained/SortingAlgorithmsExplained.html
 <br/><br/>
 
 
@@ -130,6 +118,4 @@ Time complexity:
 |O(n+k)|O(n+k)|O(n2)|
 
 
-![bucket sort animated](https://miro.medium.com/max/800/1*_2l-UN7jcQp54hgazT6iVA.gif)
-
-Source: https://medium.com/@allegranzia/bucket-sort-in-ruby-a062d60ca4b3
+![bucket sort animated](https://github.com/asinghgaba/Sorting-Algorithms-Visualizer-Wiki/blob/master/gifs/bucket_sort.gif?raw=true)
