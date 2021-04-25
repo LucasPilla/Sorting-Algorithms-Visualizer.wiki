@@ -2,8 +2,7 @@
 This page was made thanks to [@asinghgaba](https://github.com/asinghgaba) and [@viveksoundrapandy](https://github.com/viveksoundrapandy)
 
 
-❗ Currently there is no way to open pull requests to the wiki, so if you want to contribute the oficial wiki repository is [Sorting-Algorithms-Visualizer-Wiki](https://github.com/asinghgaba/Sorting-Algorithms-Visualizer-Wiki). Open an issue here 
-reporting your changes❗
+❗ Currently there is no way to open pull requests to the wiki, so if you want to contribute just open an issue❗
 
 ## Algorithms
 
