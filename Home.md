@@ -1,9 +1,6 @@
 # Sorting Algorithms Visualizer
 This page was made thanks to [@asinghgaba](https://github.com/asinghgaba) and [@viveksoundrapandy](https://github.com/viveksoundrapandy)
 
-
-❗ Currently there is no way to open pull requests to the wiki, so if you want to contribute just open an issue❗
-
 ## Algorithms
 
 ### Bubble Sort  
